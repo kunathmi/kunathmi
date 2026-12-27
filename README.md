@@ -21,7 +21,7 @@ You can find more details on my [portfolio page](https://kunathmi.github.io).
 ![Python](https://img.shields.io/badge/Python-Expert-green)
 ![Git](https://img.shields.io/badge/Git-Fluent-blue)
 ![SQL](https://img.shields.io/badge/SQL-Proficient-orange)
-
+![R](https://img.shields.io/badge/R-Proficient-orange)
 
 ## Connect 
 
