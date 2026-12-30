@@ -1,42 +1,31 @@
 # Hi, I'm Mia!
 
-Aspiring data scientist @ MSU | Python, Git, SQL, reproducible workflows
+I'm a graduate student pursuing an M.S. in Computational Mathematics, Science, and Engineering at Michigan State University, with a background in Data Science.
 
-## About
-I'm a student interested in data science, machine learning, and building projects with real-world data.
+I'm interested in applying mathematical and computational methods to solve real-world problems, particularly in machine learning, data analysis, and scientific computing.
+
 
 You can find more details on my [portfolio page](https://kunathmi.github.io).
 
-## Currently
-- Coursework in modern tools based on industry needs
-- Working on data visualizations + ML projects
+### Areas of Interest
+- Machine Learning & Predictive Modeling
+- Numerical Linear Algebra & Optimization
+- Statistical Analysis & Data Visualization
+- Scientific Computing
 
-## Projects
-- Concrete Cracks Classification 
-- Dance Genre Classification
-- NYC 311 Service Request Analysis Project
+### Technical Skills
+- **Languages:** Python, SQL, R
+- **Data Science:** NumPy, Pandas, Scikit-learn
+- **Visualization:** Matplotlib, Seaborn, Plotly
+- **Computational Methods:** PCA, SVD, numerical optimization
 
-## Skills
+### Featured Projects
+See my pinned repositories below for selected work in machine learning, computational mathematics, and applied data science.
 
-![Python](https://img.shields.io/badge/Python-Expert-green)
-![Git](https://img.shields.io/badge/Git-Fluent-blue)
-![SQL](https://img.shields.io/badge/SQL-Proficient-orange)
-![R](https://img.shields.io/badge/R-Proficient-orange)
+### Education
+- M.S. Computational Mathematics, Science, and Engineering — Michigan State University
+- B.S. Data Science — Michigan State University
 
 ## Connect 
 
 [LinkedIn](https://www.linkedin.com/in/mia-kunath) | [Email](kunathmi@msu.edu)
-<!--
-**kunathmi/kunathmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
